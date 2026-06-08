@@ -1,0 +1,7 @@
+Looking in indexes: https://mirrors.cloud.tencent.com/pypi/simple/
+Requirement already satisfied: numba in e:\my-project\ÖÜ½ÜÂ×ÉùÒô¸´¿Ì\venv\lib\site-packages (0.65.1)
+Requirement already satisfied: llvmlite<0.48,>=0.47.0dev0 in e:\my-project\ÖÜ½ÜÂ×ÉùÒô¸´¿Ì\venv\lib\site-packages (from numba) (0.47.0)
+Requirement already satisfied: numpy>=1.22 in e:\my-project\ÖÜ½ÜÂ×ÉùÒô¸´¿Ì\venv\lib\site-packages (from numba) (2.4.6)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.1.2
+[notice] To update, run: E:\my-project\ÖÜ½ÜÂ×ÉùÒô¸´¿Ì\venv\Scripts\python.exe -m pip install --upgrade pip

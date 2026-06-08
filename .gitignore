@@ -1,0 +1,51 @@
+# Python 虚拟环境（每个 ~5万文件）
+venv/
+rvc_venv/
+micromamba_env/
+
+# Python 完整安装
+python310/
+python310_full/
+
+# 安装包
+*.exe
+
+# 训练数据（大量音频文件）
+dataset/
+
+# 目标歌曲（原始FLAC+分离后文件）
+target_songs/
+
+# 输出
+output/
+
+# UVR 人声分离工具
+UVR/
+
+# 模型文件过大（>100MB）
+model/*.pth
+
+# RVC WebUI 上游仓库
+RVC-WebUI/
+
+# 临时/调试文件
+*tmp*
+*_tmp*
+_debug*
+_compare*
+_dbg*
+_cmp*
+_q*
+_pre_shift*
+
+# 安装器
+Miniconda3-installer.exe
+micromamba.exe
+python310-full.exe
+=0.59
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
